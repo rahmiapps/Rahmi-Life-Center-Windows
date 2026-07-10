@@ -5,7 +5,7 @@
 <h1 align="center">Rahmi Life Center for Windows</h1>
 
 <p align="center">
-  A modern local Windows app for organizing your private life: documents, contracts, invoices, devices, warranties, home, car, subscriptions, tasks, reminders and emergency files.
+  A modern local Windows app for organizing your private life: documents, contracts, invoices, devices, warranties, home, car, subscriptions, tasks, reminders and emergency files. Rahmi Life Center for Windows is an offline-first personal dashboard for organizing your private life: documents, contracts, invoices, devices, warranties, subscriptions, home, car and emergency information.
 </p>
 
 <p align="center">
